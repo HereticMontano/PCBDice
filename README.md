@@ -42,8 +42,10 @@ After the PCB arrived from the manufacturer, I found two main issues: the footpr
 I managed to fit the resistors by mounting them vertically, and the transistor does fit, but soldering was a nightmare because the pins are too close together.
 I will update the KiCad files, though I don't plan to order a new batch with this fix.
 
+![PCB Front](assets/PCB_Front.jpeg)
+![PCB Back](assets/PCB_Back.jpeg)
+
 ![End Front](assets/End_Front.jpeg)
 ![End Back](assets/End_Back.jpeg)
 
-![PCB Front](assets/PCB_Front.jpeg)
-![PCB Back](assets/PCB_Back.jpeg)
+
