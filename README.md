@@ -37,4 +37,13 @@ Using this small PCB to following the conection from on leg to another was a nig
 
 ## Therd step (PCB)
 
-Keep learning KiCad and how to use the PCB Editor, managment the footprint of the diferente components  
+Still learning KiCad, how to use the PCB Editor, and how to manage footprints for different components.
+After the PCB arrived from the manufacturer, I found two main issues: the footprints for the resistors and the transistor are too small.
+I managed to fit the resistors by mounting them vertically, and the transistor does fit, but soldering was a nightmare because the pins are too close together.
+I will update the KiCad files, though I don't plan to order a new batch with this fix.
+
+![End Front](assets/End_Front.jpeg)
+![End Back](assets/End_Back.jpeg)
+
+![PCB Front](assets/PCB_Front.jpeg)
+![PCB Back](assets/PCB_Back.jpeg)
